@@ -1,0 +1,74 @@
+GLACIERS, DROP BY DROP · VERSIONE PER MOSTRA (parete 16:9, touch)
+=================================================================
+
+Cosa c'è
+- index.html : l'installazione completa in un solo file. Funziona SENZA internet
+  (dati WGMS, mappa, caratteri e librerie sono tutti dentro il file).
+
+Come avviarla sul computer collegato al proiettore
+1. Copiare index.html sul computer (per esempio sul Desktop).
+2. Aprirla con Google Chrome a schermo intero, in modalità kiosk:
+   - Windows:  "C:\Program Files\Google\Chrome\Application\chrome.exe" --kiosk --app="file:///C:/Users/NOME/Desktop/index.html" --disable-pinch --overscroll-history-navigation=0
+   - macOS:    /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --kiosk --app="file:///Users/NOME/Desktop/index.html" --disable-pinch --overscroll-history-navigation=0
+   Per uscire dalla modalità kiosk: Alt+F4 (Windows) o Cmd+Q (macOS).
+   In alternativa: aprire il file in Chrome e premere il tasto F per lo schermo intero.
+3. Risoluzione 1920x1080 (o 3840x2160): l'immagine si adatta a qualsiasi 16:9.
+4. Disattivare lo standby e lo screensaver del computer.
+
+Come si comporta
+- Mondo: 84 ghiacciai misurati (61 "reference" + 23 "benchmark" del WGMS) disegnati
+  come gocce di ghiaccio, raggruppati in 14 regioni. Ogni goccia parte piena e si
+  rimpicciolisce con il ghiaccio perso. Stessa scala per tutti: goccia piena = 80 m
+  d'acqua equivalente.
+- Toccando una regione la mappa zooma; toccando un ghiacciaio si apre la sua scheda:
+  la goccia grande si consuma anno per anno dal 1970 a oggi, con le gocce d'acqua che
+  cadono, il contatore dei metri persi, la superficie, il confronto con la media
+  mondiale e i grafici. Il pulsante "Watch it melt again" riparte da capo.
+- La barra in basso (anni 1970–2025) è il bilancio annuale medio dei ghiacciai di
+  riferimento mondiali: toccando un anno tutte le gocce mostrano quell'anno.
+- Senza tocchi per 25 secondi parte la modalità "attrazione": gli anni scorrono da soli
+  dal 1970 al 2025 e le gocce si sciolgono su tutta la mappa.
+- Dopo 45 secondi senza tocchi la vista regionale torna al mondo; dopo 65 secondi la
+  scheda del ghiacciaio si chiude (barra azzurra in basso negli ultimi 15 secondi).
+- Il tocco sceglie sempre il bersaglio più vicino: nessuna zona sensibile si sovrappone.
+- Il puntatore del mouse si nasconde da solo; Esc chiude la scheda / torna al mondo.
+
+Hardware per rendere il muro touch
+- Proiettore interattivo a ottica ultracorta (sensore IR integrato), oppure
+- proiettore normale + sensore LiDAR da parete collegato via USB (si presenta come touchscreen).
+- In entrambi i casi va fatta la calibrazione del tocco dal software del produttore.
+
+Fonti
+- WGMS (2026): Fluctuations of Glaciers Database. World Glacier Monitoring Service, Zurigo.
+  https://doi.org/10.5904/wgms-fog-2026-02-10  (bilanci di massa annuali, aree, enti di misura)
+- Elenco dei ghiacciai reference e benchmark: https://wgms.ch/products_ref_glaciers/
+- Innalzamento del mare dovuto ai ghiacciai: GlaMBIE (2024) Glacier Mass Balance Intercomparison Exercise
+  Dataset 1.0.0, WGMS, https://doi.org/10.5904/wgms-glambie-2024-07 ; articolo: The GlaMBIE Team (2025),
+  Community estimate of global glacier mass changes from 2000 to 2023, Nature 639, https://doi.org/10.1038/s41586-024-08545-z
+  Conversione: 362,5 miliardi di tonnellate (Gt) di ghiaccio = 1 mm di livello medio del mare.
+- Livello medio globale del mare dal 1993: NOAA Laboratory for Satellite Altimetry,
+  https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/LSA_SLR_timeseries_global.php
+  (file slr_sla_gbl_free_ref_90.csv: TOPEX/Poseidon, Jason-1/2/3, Sentinel-6MF; segnale stagionale rimosso;
+  senza correzione GIA). Medie annuali, rispetto alla media del 1993.
+  "Altimetry data are provided by the NOAA Laboratory for Satellite Altimetry."
+- Media mondiale dei ghiacciai di riferimento: https://wgms.ch/global-glacier-state/
+  (file mb_ref.csv, versione database 2026-02-10)
+- Citazione richiesta dal WGMS: WGMS 2023, Global Glacier Change Bulletin No. 5 (2020–2021).
+- Coste: Natural Earth via world-atlas (land-50m). Grafica: D3.js.
+
+Colonna del mare (a destra)
+- Acqua blu: quanto è salito il mare in media nel mondo dal 1993 (satelliti NOAA).
+- Banda azzurra: la parte dovuta alla fusione di TUTTI i ghiacciai del mondo dal 2000 (GlaMBIE):
+  18,1 mm nel 2000–2023, circa il 22% della salita misurata nello stesso periodo (81,7 mm).
+  Non comprende le calotte di Groenlandia e Antartide, che GlaMBIE non tratta.
+- Banda bianca (vista regionale): il contributo dei ghiacciai di quella regione.
+- I valori GlaMBIE riguardano tutti i ghiacciai di una regione, non solo quelli misurati a terra sulla mappa.
+
+Note di metodo
+- "m" = metri d'acqua equivalente (m w.e.): massa persa per metro quadrato di ghiacciaio.
+  Spessore di ghiaccio ≈ m w.e. / 0,9.
+- Per i ghiacciai misurati dal 1970 il conteggio parte dal 1970 (come la serie mondiale WGMS);
+  per gli altri dal primo anno misurato. Gli anni senza misure non sono contati e, nel
+  confronto con la media mondiale, vengono esclusi anche dalla serie mondiale.
+- Le regioni della mappa sono raggruppamenti per la visualizzazione (Altai con l'Asia
+  centrale, Parlung con l'Himalaya, Ande divise in tropicali e meridionali).

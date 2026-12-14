@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Glaciers, drop by drop — exhibition wall</title>
+<meta name="claude:search" content="A full-screen interactive exhibition wall about shrinking glaciers: a dark dot-matrix world map with the 84 WGMS reference and benchmark glaciers drawn as ice drops. Touch a region to zoom in, touch a glacier to watch a big drop of ice melt away year by year from 1970 to {{Y1}}, with its annual mass balance, cumulative loss, surface area change and comparison with the world average. Glacier mass loss and climate change installation for projection.">
+<style>/*FONTS*/</style>
+<style>/*CSS*/</style>
+</head>
+<body class="hide-cursor">
+<div id="stage">
+  <div class="layer" id="map-layer">
+    <canvas id="land"></canvas>
+    <svg id="map-svg" role="img" aria-label="World map of measured glaciers drawn as ice drops"></svg>
+  </div>
+  <div class="layer hud" id="hud">
+    <div class="title" id="title"><div class="kicker">Vert Project · Ice Atlas · 1970–{{Y1}}</div><h1>Glaciers,<br><em>drop by drop</em></h1></div>
+    <div class="region-info" id="region-info"></div>
+    <div class="yearbox"><div class="year-big" id="year-big">{{Y1}}</div><div class="year-sub" id="year-sub"></div></div>
+    <div class="legend" id="legend">
+      <div class="lg-row"><svg width="250" height="64" id="legend-drops"></svg></div>
+      <div class="lg-t">Every drop starts full and melts with the ice its glacier loses.<br>Same scale everywhere: a full drop is 80 m of water.</div>
+    </div>
+    <div class="prompt" id="prompt"><i></i><span id="prompt-t">Touch a region</span></div>
+    <div class="world-btn" id="world-btn" role="button">‹ World</div>
+    <div class="timeline" id="timeline"></div>
+    <svg id="gauge" class="gauge"></svg>
+  </div>
+  <div class="layer" id="scene">
+    <div class="back" id="back" role="button" aria-label="Back">×</div>
+    <div class="left" id="scene-left"></div>
+    <svg id="drop-svg" width="760" height="1080"></svg>
+    <div id="charts"></div>
+    <div class="idle-bar" id="idle-bar"></div>
+  </div>
+  <div class="credit">Glaciers: WGMS Fluctuations of Glaciers, doi:{{FOG_DOI}} · Glaciers → sea: GlaMBIE, doi:10.5904/wgms-glambie-2024-07 · Altimetry data are provided by the NOAA Laboratory for Satellite Altimetry</div>
+</div>
+<script>/*D3*/</script>
+<script>/*TOPO*/</script>
+<script>window.GDATA=/*DATA*/;window.SEA=/*SEA*/;window.LANDTOPO=/*LAND*/;</script>
+<script>/*APP*/</script>
+</body>
+</html>

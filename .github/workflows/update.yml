@@ -1,0 +1,60 @@
+name: Monthly data update and publish
+
+on:
+  schedule:
+    - cron: "41 5 5 * *"   # 05:41 UTC on the 5th of every month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", "pipeline/**", "data/reference_glaciers.csv"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore downloads
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+      - name: Download new versions (WGMS FoG, GlaMBIE, NOAA sea level)
+        run: python pipeline/fetch.py
+      - name: Build data
+        run: python pipeline/build.py
+      - name: Build the exhibition file
+        run: python pipeline/render.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "glacier-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          cp data/raw/sources.json build/sources.json
+          git add build dist
+          if git diff --cached --quiet; then echo "No new data."; else git commit -m "Data update $(date -u +%Y-%m-%d)"; git push; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

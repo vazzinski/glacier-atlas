@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite WGMS, GlaMBIE and NOAA LSA as listed in the README."
+title: "Ice Atlas: Glaciers, drop by drop"
+type: software
+authors:
+  - family-names: Azzimato
+    given-names: Valerio
+    affiliation: "Vert Project SRL; Università degli Studi Link Campus di Roma"
+license: MIT
+repository-code: "https://github.com/vazzinski/glacier-atlas"
+url: "https://vazzinski.github.io/glacier-atlas/"
+keywords: [glaciers, mass balance, sea level, open data, WGMS, GlaMBIE, data accessibility, exhibition]
+references:
+  - type: data
+    title: "Fluctuations of Glaciers Database"
+    authors: [{name: "World Glacier Monitoring Service (WGMS)"}]
+    doi: "10.5904/wgms-fog-2026-02-10"
+  - type: data
+    title: "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset 1.0.0"
+    authors: [{name: "GlaMBIE"}]
+    doi: "10.5904/wgms-glambie-2024-07"
+  - type: article
+    title: "Community estimate of global glacier mass changes from 2000 to 2023"
+    authors: [{name: "The GlaMBIE Team"}]
+    journal: "Nature"
+    year: 2025
+    doi: "10.1038/s41586-024-08545-z"

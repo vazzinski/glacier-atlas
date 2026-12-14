@@ -1,0 +1,85 @@
+fog_id,name,kind,display_region,country,cc
+90,Gulkana,reference,Alaska & Western North America,USA,US
+94,Wolverine,reference,Alaska & Western North America,USA,US
+76,Columbia (2057),reference,Alaska & Western North America,USA,US
+1367,Easton,reference,Alaska & Western North America,USA,US
+3334,Lemon Creek,reference,Alaska & Western North America,USA,US
+79,Rainbow,reference,Alaska & Western North America,USA,US
+205,South Cascade,reference,Alaska & Western North America,USA,US
+45,Helm,reference,Alaska & Western North America,Canada,CA
+57,Peyto,reference,Alaska & Western North America,Canada,CA
+41,Place,reference,Alaska & Western North America,Canada,CA
+39,Devon Ice Cap NW,reference,Arctic Canada,Canada,CA
+16,Meighen Ice Cap,reference,Arctic Canada,Canada,CA
+3690,Melville South Ice Cap,reference,Arctic Canada,Canada,CA
+0,White,reference,Arctic Canada,Canada,CA
+3067,Brúarjökull,reference,Iceland,Iceland,IS
+3069,Eyjabakkajökull,reference,Iceland,Iceland,IS
+3088,Hofsjökull E,reference,Iceland,Iceland,IS
+3089,Hofsjökull N,reference,Iceland,Iceland,IS
+3090,Hofsjökull SW,reference,Iceland,Iceland,IS
+3126,Tungnárjökull,reference,Iceland,Iceland,IS
+292,Austre Broeggerbreen,reference,Svalbard,Norway (Svalbard),SJ
+291,Midtre Lovénbreen,reference,Svalbard,Norway (Svalbard),SJ
+317,Aalfotbreen,reference,Scandinavia,Norway,NO
+298,Engabreen,reference,Scandinavia,Norway,NO
+299,Graasubreen,reference,Scandinavia,Norway,NO
+300,Hellstugubreen,reference,Scandinavia,Norway,NO
+323,Langfjordjoekelen,reference,Scandinavia,Norway,NO
+290,Nigardsbreen,reference,Scandinavia,Norway,NO
+2296,Rembesdalskaaka,reference,Scandinavia,Norway,NO
+302,Storbreen,reference,Scandinavia,Norway,NO
+1461,Marmaglaciären,reference,Scandinavia,Sweden,SE
+334,Rabots Glaciär,reference,Scandinavia,Sweden,SE
+342,Riukojietna,reference,Scandinavia,Sweden,SE
+332,Storglaciären,reference,Scandinavia,Sweden,SE
+1305,Goldbergkees,reference,European Alps & Pyrenees,Austria,AT
+491,Hintereisferner,reference,European Alps & Pyrenees,Austria,AT
+480,Jamtalferner,reference,European Alps & Pyrenees,Austria,AT
+507,Kesselwandferner,reference,European Alps & Pyrenees,Austria,AT
+566,Pasterze,reference,European Alps & Pyrenees,Austria,AT
+489,Vernagtferner,reference,European Alps & Pyrenees,Austria,AT
+394,Allalin,reference,European Alps & Pyrenees,Switzerland,CH
+463,Basòdino,reference,European Alps & Pyrenees,Switzerland,CH
+2660,Clariden,reference,European Alps & Pyrenees,Switzerland,CH
+367,Giétro,reference,European Alps & Pyrenees,Switzerland,CH
+359,Gries,reference,European Alps & Pyrenees,Switzerland,CH
+408,Silvretta,reference,European Alps & Pyrenees,Switzerland,CH
+942,Maladeta,reference,European Alps & Pyrenees,Spain,ES
+354,Argentière,reference,European Alps & Pyrenees,France,FR
+356,Saint Sorlin,reference,European Alps & Pyrenees,France,FR
+635,Caresèr,reference,European Alps & Pyrenees,Italy,IT
+1264,Ciardoney,reference,European Alps & Pyrenees,Italy,IT
+726,Djankuat,reference,Caucasus,Russia,RU
+761,Garabashi,reference,Caucasus,Russia,RU
+794,Leviy Aktru,reference,Central Asia & Altai,Russia,RU
+732,Abramov,reference,Central Asia & Altai,Kyrgyzstan,KG
+753,Golubin,reference,Central Asia & Altai,Kyrgyzstan,KG
+813,Kara-Batkak,reference,Central Asia & Altai,Kyrgyzstan,KG
+817,Ts. Tuyuksuyskiy,reference,Central Asia & Altai,Kazakhstan,KZ
+853,Urumqi Glacier No. 1,reference,Central Asia & Altai,China,CN
+26615,Zongo,reference,Tropical Andes,Bolivia,BO
+1344,Echaurren Norte,reference,Southern Andes,Chile,CL
+3350,Freya,benchmark,Greenland,Greenland,GL
+1629,Mittivakkat,benchmark,Greenland,Greenland,GL
+3660,Langjökull Ice Cap,benchmark,Iceland,Iceland,IS
+2669,Irenebreen,benchmark,Svalbard,Norway (Svalbard),SJ
+2307,Waldemarbreen,benchmark,Svalbard,Norway (Svalbard),SJ
+305,Werenskioldbreen,benchmark,Svalbard,Norway (Svalbard),SJ
+2867,Ossoue,benchmark,European Alps & Pyrenees,France,FR
+3987,Parlung No. 94,benchmark,Himalaya & Tibet,China,CN
+2921,Chhota Shigri,benchmark,Himalaya & Tibet,India,IN
+3996,Mera,benchmark,Himalaya & Tibet,Nepal,NP
+3997,Pokalde,benchmark,Himalaya & Tibet,Nepal,NP
+1516,Rikha Samba,benchmark,Himalaya & Tibet,Nepal,NP
+912,Yala,benchmark,Himalaya & Tibet,Nepal,NP
+2000,Martial Este,benchmark,Southern Andes,Argentina,AR
+2667,Charquini Sur,benchmark,Tropical Andes,Bolivia,BO
+3972,Mocho Choshuenco SE,benchmark,Southern Andes,Chile,CL
+2721,Conejeras,benchmark,Tropical Andes,Colombia,CO
+1624,Antizana 15 Alpha,benchmark,Tropical Andes,Ecuador,EC
+1597,Brewster,benchmark,New Zealand,New Zealand,NZ
+1538,Rolleston,benchmark,New Zealand,New Zealand,NZ
+2665,Bahía del Diablo,benchmark,Antarctic Peninsula,Antarctica,AQ
+3367,Hurd,benchmark,Antarctic Peninsula,Antarctica,AQ
+3366,Johnsons,benchmark,Antarctic Peninsula,Antarctica,AQ

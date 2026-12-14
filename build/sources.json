@@ -1,0 +1,21 @@
+{
+ "fog": {
+  "version": "2026-02-10",
+  "doi": "10.5904/wgms-fog-2026-02-10",
+  "url": "https://wgms.ch/downloads/DOI-WGMS-FoG-2026-02-10.zip",
+  "retrieved": "2026-12-14"
+ },
+ "mb_ref": {
+  "url": "https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10",
+  "retrieved": "2026-12-14"
+ },
+ "glambie": {
+  "url": "https://wgms.ch/downloads/GlaMBIE_Data_DOI_10.5904_wgms-glambie-2024-07.zip",
+  "doi": "10.5904/wgms-glambie-2024-07",
+  "retrieved": "2026-12-14"
+ },
+ "noaa_gmsl": {
+  "url": "https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/slr/slr_sla_gbl_free_ref_90.csv",
+  "retrieved": "2026-12-14"
+ }
+}
