@@ -42,9 +42,13 @@ jobs:
         run: |
           git config user.name "glacier-atlas-bot"
           git config user.email "actions@users.noreply.github.com"
-          cp data/raw/sources.json build/sources.json
-          git add build dist
-          if git diff --cached --quiet; then echo "No new data."; else git commit -m "Data update $(date -u +%Y-%m-%d)"; git push; fi
+          git add build/glaciers.json build/sea.json dist
+          if git diff --cached --quiet; then
+            echo "No new data."   # only download dates would change: nothing to commit
+          else
+            cp data/raw/sources.json build/sources.json; git add build/sources.json
+            git commit -m "Data update $(date -u +%Y-%m-%d)"; git push
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
