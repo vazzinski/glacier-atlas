@@ -1,0 +1,63 @@
+{
+  "title": "Ice Atlas: Glaciers, drop by drop",
+  "upload_type": "software",
+  "description": "Open-source, self-updating web atlas of cumulative mass balance since 1970 for the 84 WGMS reference and benchmark glaciers, linked to glacier-driven sea-level rise (GlaMBIE) and satellite altimetry (NOAA LSA). A monthly GitHub Actions workflow fetches the newest data releases, rebuilds the derived dataset and redeploys a static website and an offline single-file build.",
+  "creators": [
+    {
+      "name": "Azzimato, Valerio",
+      "affiliation": "Vert Project SRL; Università degli Studi Link Campus, Rome"
+    },
+    {
+      "name": "Spallotta, Francesco",
+      "affiliation": "Vert Project SRL; Sapienza University of Rome"
+    },
+    {
+      "name": "Ruperto, Marco",
+      "affiliation": "Vert Project SRL"
+    },
+    {
+      "name": "Ruperto, Matteo",
+      "affiliation": "Vert Project SRL"
+    },
+    {
+      "name": "Vert Project",
+      "affiliation": "Vert Project SRL, Rome, Italy"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "glaciers",
+    "glacier mass balance",
+    "sea-level rise",
+    "WGMS",
+    "GlaMBIE",
+    "satellite altimetry",
+    "open data",
+    "reproducibility"
+  ],
+  "version": "1.0.0",
+  "notes": "Supported by ESA BIC Lazio (European Space Agency Business Incubation Centre Lazio), managed by Lazio Innova. Online through the Vert Project website: https://vert-project.com",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/vazzinski/glacier-atlas",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5904/wgms-fog-2026-02-10",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5904/wgms-glambie-2024-07",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41586-024-08545-z",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

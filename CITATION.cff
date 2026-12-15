@@ -5,7 +5,17 @@ type: software
 authors:
   - family-names: Azzimato
     given-names: Valerio
-    affiliation: "Vert Project SRL; Università degli Studi Link Campus di Roma"
+    affiliation: "Vert Project SRL; Università degli Studi Link Campus, Rome"
+  - family-names: Spallotta
+    given-names: Francesco
+    affiliation: "Vert Project SRL; Sapienza University of Rome"
+  - family-names: Ruperto
+    given-names: Marco
+    affiliation: "Vert Project SRL"
+  - family-names: Ruperto
+    given-names: Matteo
+    affiliation: "Vert Project SRL"
+  - name: "Vert Project"
 license: MIT
 repository-code: "https://github.com/vazzinski/glacier-atlas"
 url: "https://vazzinski.github.io/glacier-atlas/"
