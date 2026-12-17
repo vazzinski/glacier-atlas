@@ -36,6 +36,8 @@ jobs:
         run: python pipeline/fetch.py
       - name: Build data
         run: python pipeline/build.py
+      - name: Check data (stops here if anything is off)
+        run: python pipeline/check.py
       - name: Build the exhibition file
         run: python pipeline/render.py
       - name: Commit if anything changed

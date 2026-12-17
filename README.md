@@ -36,6 +36,7 @@ Python 3.9+ and nothing else (standard library only).
 ```bash
 python pipeline/fetch.py    # downloads FoG, mb_ref, GlaMBIE and NOAA into data/raw/ (only new versions)
 python pipeline/build.py    # build/glaciers.json and build/sea.json
+python pipeline/check.py    # completeness, plausible ranges, sums and unit conversions; stops on any error
 python pipeline/render.py   # dist/index.html, a single offline file
 ```
 
