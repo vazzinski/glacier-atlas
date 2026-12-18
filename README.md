@@ -1,12 +1,16 @@
 # Ice Atlas — Glaciers, drop by drop
 
-An open, reproducible, touch-friendly wall about glacier loss and sea-level rise, built entirely from public data.
-84 WGMS reference and benchmark glaciers are drawn as drops of ice that melt year by year from 1970; touching a glacier
-opens its record (annual balance, cumulative loss, surface area, comparison with the world). A gauge shows how much the
-oceans have risen since 1993 and the share that came from melting glaciers.
+An open, reproducible atlas of glacier loss and sea-level rise, built entirely from public data.
+It follows the 84 WGMS reference and benchmark glaciers since 1970 and shows how much the oceans have risen since 1993
+and the share that came from melting glaciers.
 
-The whole installation is **one self-contained HTML file** (`dist/index.html`, about 1 MB) that runs offline in any
-modern browser — on a laptop, a projector or a touch wall. It is also published on GitHub Pages.
+It comes in two versions, both single self-contained HTML files (about 1 MB each) that also run offline:
+
+- **`dist/index.html` — the web atlas.** A navigable page: world map of the glaciers (zoom, filter, search), a page for
+  each glacier (cumulative and annual balance, surface area, region's contribution to sea level), all glaciers since
+  1970 with a sortable ranking, glaciers and the sea, CSV downloads, method and sources. Published on GitHub Pages.
+- **`dist/wall.html` — the exhibition wall.** A full-screen 16:9 touch version for projections and touch walls, where
+  every glacier is a drop of ice that melts year by year.
 
 ## Data sources
 
@@ -37,7 +41,7 @@ Python 3.9+ and nothing else (standard library only).
 python pipeline/fetch.py    # downloads FoG, mb_ref, GlaMBIE and NOAA into data/raw/ (only new versions)
 python pipeline/build.py    # build/glaciers.json and build/sea.json
 python pipeline/check.py    # completeness, plausible ranges, sums and unit conversions; stops on any error
-python pipeline/render.py   # dist/index.html, a single offline file
+python pipeline/render.py   # dist/index.html (web atlas) and dist/wall.html (exhibition), single offline files
 ```
 
 ## Automatic updates

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Atlas — Glaciers, drop by drop</title>
+<meta name="description" content="Open, self-updating atlas of the 84 WGMS reference and benchmark glaciers: cumulative mass balance since 1970, and how much melting glaciers add to sea level. Data from WGMS, GlaMBIE and NOAA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 C16 3 6 15 6 21 a10 10 0 0 0 20 0 C26 15 16 3 16 3Z' fill='%23cdeffd' stroke='%237dd3fc' stroke-width='2'/%3E%3C/svg%3E">
+<style>/*FONTS*/</style>
+<style>/*CSS*/</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="#top"><span class="brand-drop"></span>Ice Atlas</a>
+  <div class="nav-links">
+    <a href="#explore">Explore</a>
+    <a href="#read">How to read</a>
+    <a href="#all">All glaciers</a>
+    <a href="#sea">Sea level</a>
+    <a href="#data">Data</a>
+    <a href="#sources">Sources</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="kicker">Vert Project · WGMS reference &amp; benchmark glaciers · 1970–{{Y1}}</div>
+  <h1>Glaciers,<br><em>drop by drop</em></h1>
+  <p class="lead" id="lead"></p>
+  <div class="hero-stats" id="hero-stats"></div>
+  <div class="hero-cta">
+    <a class="btn btn-ice" href="#explore">Explore the map</a>
+    <a class="btn" href="#sea">Glaciers and the sea</a>
+    <a class="btn" href="#data">Download the data</a>
+  </div>
+</header>
+
+<section class="explore" id="explore">
+  <div class="explore-grid">
+    <div class="panel map-panel">
+      <div class="map-tools">
+        <div class="chips" role="group" aria-label="Which glaciers">
+          <button class="chip" data-kind="all" aria-pressed="true">All 84</button>
+          <button class="chip" data-kind="reference" aria-pressed="false">Reference</button>
+          <button class="chip" data-kind="benchmark" aria-pressed="false">Benchmark</button>
+        </div>
+        <label class="pick"><span class="small">Glacier</span>
+          <select id="pick" aria-label="Choose a glacier"></select>
+        </label>
+      </div>
+      <svg id="map" role="img" aria-label="World map of the 84 measured glaciers, coloured by how much ice each has lost since 1970"></svg>
+      <div class="map-legend" id="map-legend"></div>
+    </div>
+    <aside class="panel detail" id="detail" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section class="read wrap" id="read">
+  <h2 class="sec-title">How to read this atlas</h2>
+  <div class="read-grid">
+    <div class="card"><h3>Mass balance</h3><p>Each year, glaciologists measure how much snow a glacier gains and how much ice it loses. The difference is its <b>annual mass balance</b>, given in metres of <b>water equivalent</b> (m w.e.): the depth of water you would get by melting the change and spreading it evenly over the glacier.</p></div>
+    <div class="card"><h3>Cumulative balance</h3><p>Adding the yearly values from 1970 gives the <b>cumulative balance</b>: how much a glacier has lost since then. −30 m w.e. means a layer of ice about 33 m thick has melted away over the whole glacier. Years without a measurement are left out, never guessed.</p></div>
+    <div class="card"><h3>Reference and benchmark</h3><p>The World Glacier Monitoring Service calls <b>reference glaciers</b> those with at least 30 years of continuous measurements, and <b>benchmark glaciers</b> those with shorter but reliable records. Together they are the backbone of global glacier monitoring.</p></div>
+    <div class="card"><h3>From ice to sea</h3><p>Ice that melts from glaciers on land ends up in the ocean. 362.5 billion tonnes (Gt) of ice raise global sea level by 1 mm. Satellites have measured the total rise of the sea since 1993; GlaMBIE tells us how much of it came from glaciers.</p></div>
+  </div>
+</section>
+
+<section class="all wrap" id="all">
+  <h2 class="sec-title">Every glacier since 1970</h2>
+  <p class="lead small-lead" id="all-lead"></p>
+  <div class="panel"><svg id="all-chart" role="img" aria-label="Cumulative mass balance of all 84 glaciers since 1970"></svg></div>
+  <h3 class="sub-h">Ranking</h3>
+  <div class="panel table-wrap">
+    <table class="rank" id="rank"><thead><tr>
+      <th data-k="name">Glacier</th><th data-k="country">Country</th><th data-k="region">Region</th><th data-k="kind">Type</th>
+      <th data-k="years" class="num">Record</th><th data-k="cum" class="num">Since 1970 (m w.e.)</th></tr></thead><tbody></tbody></table>
+  </div>
+</section>
+
+<section class="sea wrap" id="sea">
+  <h2 class="sec-title">Glaciers and the sea</h2>
+  <p class="lead small-lead" id="sea-lead"></p>
+  <div class="sea-grid">
+    <div class="panel"><h3 class="panel-h">Rise in global mean sea level since 2000</h3><svg id="sea-chart" role="img" aria-label="Global mean sea level rise since 2000 and the part supplied by glaciers"></svg></div>
+    <div class="panel"><h3 class="panel-h">Sea-level contribution by region, 2000–{{SY1}}</h3><svg id="region-chart" role="img" aria-label="Glacier contribution to sea-level rise by region"></svg></div>
+  </div>
+</section>
+
+<section class="data wrap" id="data">
+  <h2 class="sec-title">Download the data</h2>
+  <p class="lead small-lead">Everything shown here, as plain CSV files. The data are rebuilt every month from the newest WGMS, GlaMBIE and NOAA releases.</p>
+  <div class="dl">
+    <button class="btn" data-dl="summary">Glacier summary (84 rows)</button>
+    <button class="btn" data-dl="annual">Annual and cumulative balance, every glacier and year</button>
+    <button class="btn" data-dl="reference">Reference-glacier mean since 1970</button>
+    <button class="btn" data-dl="sea">Sea level and glacier contribution</button>
+  </div>
+</section>
+
+<section class="sources wrap" id="sources">
+  <details class="fold">
+    <summary><h2 class="sec-title">Method</h2></summary>
+    <div class="prose">
+      <p>The annual glaciological mass balance of each glacier is taken from the newest release of the WGMS Fluctuations of Glaciers database. Cumulative balance is summed from 1970, or from the year before the first measurement where the record starts later. Years without data are not interpolated and add nothing to the sum, so for a glacier with gaps the loss is underestimated. The reference mean is the running sum of the mean annual balance of all reference glaciers measured in a given year (35 glaciers in 1970, up to 61 in the 2020s), so it is not a fixed set of glaciers.</p>
+      <p>Glacier contributions to sea level use the GlaMBIE regional and global estimates for calendar years 2000–{{SY1}}, converted at 362.5 Gt per mm. Global mean sea level is the NOAA Laboratory for Satellite Altimetry series (seasonal signal removed, no glacial isostatic adjustment), as annual means relative to 1993. The glacier share compares the two over the same interval, 1 January 2000 to 1 January {{SY1N}}.</p>
+      <p>A monthly GitHub Actions workflow downloads new data, rebuilds everything from the raw files, checks completeness, plausible ranges, cumulative sums and unit conversions, and publishes only if all checks pass. The data on this page were built from files retrieved on {{RETRIEVED}}.</p>
+    </div>
+  </details>
+  <details class="fold" open>
+    <summary><h2 class="sec-title">Sources &amp; references</h2></summary>
+    <div class="prose src-grid">
+      <div><h3>Glacier mass balance</h3><p>WGMS (2026). Fluctuations of Glaciers Database. World Glacier Monitoring Service, Zurich. <a href="https://doi.org/{{FOG_DOI}}" target="_blank" rel="noopener">doi:{{FOG_DOI}}</a>. With thanks to the national correspondents and the observers who measure these glaciers every year.</p></div>
+      <div><h3>Global glacier change</h3><p>The GlaMBIE Team (2025). Community estimate of global glacier mass changes from 2000 to 2023. <i>Nature</i> 639, 382–388. <a href="https://doi.org/10.1038/s41586-024-08545-z" target="_blank" rel="noopener">doi:10.1038/s41586-024-08545-z</a>. Dataset: <a href="https://doi.org/10.5904/wgms-glambie-2024-07" target="_blank" rel="noopener">doi:10.5904/wgms-glambie-2024-07</a>.</p></div>
+      <div><h3>Sea level</h3><p>NOAA Laboratory for Satellite Altimetry, global mean sea level from TOPEX/Poseidon, Jason-1, -2, -3 and Sentinel-6 Michael Freilich. <a href="https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/" target="_blank" rel="noopener">star.nesdis.noaa.gov/socd/lsa</a>. Altimetry data are provided by the NOAA Laboratory for Satellite Altimetry.</p></div>
+      <div><h3>Map and software</h3><p>Land outline: Natural Earth (public domain) via world-atlas. Charts: D3 (ISC licence). Fonts: Instrument Serif, Inter, JetBrains Mono (SIL Open Font License).</p></div>
+      <div><h3>Cite this atlas</h3><p>Azzimato, V., Spallotta, F., Ruperto, M., Ruperto, M., Vert Project (2026). Ice Atlas: Glaciers, drop by drop. Zenodo. <a href="https://doi.org/10.5281/zenodo.25245665" target="_blank" rel="noopener">doi:10.5281/zenodo.25245665</a>. Code: <a href="https://github.com/vazzinski/glacier-atlas" target="_blank" rel="noopener">github.com/vazzinski/glacier-atlas</a> (MIT licence).</p></div>
+      <div><h3>Exhibition version</h3><p>A full-screen touch version of this atlas, made for projections and exhibitions, runs offline as a single file: <a href="wall.html">open the exhibition wall</a>.</p></div>
+    </div>
+  </details>
+</section>
+
+<footer class="foot wrap">
+  <span>Ice Atlas · <a href="https://vert-project.com" target="_blank" rel="noopener">Vert Project</a> · Supported by ESA BIC Lazio, managed by Lazio Innova</span>
+  <span class="small">Data rebuilt monthly · last retrieval {{RETRIEVED}}</span>
+</footer>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<script>/*D3*/</script>
+<script>/*TOPO*/</script>
+<script>window.GDATA=/*DATA*/;window.SEA=/*SEA*/;window.LANDTOPO=/*LAND*/;</script>
+<script>/*APP*/</script>
+</body>
+</html>
