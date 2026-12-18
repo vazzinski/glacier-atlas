@@ -16,6 +16,6 @@
  },
  "noaa_gmsl": {
   "url": "https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/slr/slr_sla_gbl_free_ref_90.csv",
-  "retrieved": "2026-12-15"
+  "retrieved": "2026-12-18"
  }
 }
